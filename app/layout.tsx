@@ -1,0 +1,3 @@
+import type { Metadata } from "next";import "./globals.css";import { Header, Footer } from "@/components/SiteChrome";
+export const metadata:Metadata={metadataBase:new URL("https://maatouks.com.au"),title:{default:"Maatouks Law Group | Lawyers in Sydney",template:"%s | Maatouks Law Group"},description:"Legal support across Sydney, Liverpool, Penrith and Macarthur. Call Maatouks Law Group for a free phone consultation.",openGraph:{type:"website",locale:"en_AU",siteName:"Maatouks Law Group"}};
+export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en-AU"><body><Header/>{children}<Footer/></body></html>}
